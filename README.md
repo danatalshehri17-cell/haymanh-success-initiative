@@ -424,7 +424,7 @@ npm run test:watch
 
 <div align="center">
 
-**تم تطويره بواسطة [عبدالعزيز الشهري](https://github.com/alshehri)**
+**تم تطويره بواسطة [دانه تركي](https://github.com/alshehri)**
 
 *ديسمبر 2024*
 
